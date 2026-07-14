@@ -1,0 +1,10 @@
+node_modules
+.next
+coverage
+dist
+.env
+.env.local
+.DS_Store
+*.log
+bugforce.zip
+bugforce.bundle
