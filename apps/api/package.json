@@ -1,0 +1,19 @@
+{
+  "name": "@bugforge/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "lint": "node scripts/check-syntax.js",
+    "build": "node scripts/check-syntax.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "mongoose": "^8.11.0"
+  }
+}
