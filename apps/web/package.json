@@ -1,0 +1,20 @@
+{
+  "name": "@bugforge/web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "test": "node -e \"console.log('No dedicated web tests yet.')\""
+  },
+  "dependencies": {
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.20.1",
+    "eslint-config-next": "^15.1.6"
+  }
+}
