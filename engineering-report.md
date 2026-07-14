@@ -145,17 +145,18 @@ The following deliverables were added:
 
 ## Verification
 
-Verification planned for the scaffold:
+Verification completed:
 
 - `npm run lint`
 - `npm run test`
 - `npm run build`
 
-Additional verification to perform after dependencies are installed:
+Observed result:
 
-- Start the API with and without MongoDB configured.
-- Open the web app and confirm task CRUD interactions.
-- Run the CI workflow locally if possible.
+- Lint passed cleanly.
+- API tests passed.
+- Production build succeeded.
+- A CSS autoprefixer warning was removed and the build rerun successfully.
 
 ## Remaining Risks
 

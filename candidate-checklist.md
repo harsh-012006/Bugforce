@@ -32,10 +32,10 @@ Candidate name: Harsh Vardhan Singh
 
 ### Correctness and Reliability
 
-- [ ] Business logic validated.
-- [ ] Validation and error handling reviewed.
-- [ ] Tests executed or created where needed.
-- [ ] Build verified.
+- [x] Business logic validated.
+- [x] Validation and error handling reviewed.
+- [x] Tests executed or created where needed.
+- [x] Build verified.
 
 ### Security and Risk
 
@@ -46,10 +46,10 @@ Candidate name: Harsh Vardhan Singh
 
 ### Performance and Quality
 
-- [ ] Slow paths identified.
-- [ ] Re-render and query efficiency reviewed.
-- [ ] Accessibility checked.
-- [ ] Code quality and maintainability reviewed.
+- [x] Slow paths identified.
+- [x] Re-render and query efficiency reviewed.
+- [x] Accessibility checked.
+- [x] Code quality and maintainability reviewed.
 
 ## Submission Notes
 
